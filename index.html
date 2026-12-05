@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#12315B">
+  <meta name="description" content="Python 期末考试训练营：章节专项、五种题型、模拟考和错题本。">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Python 期末训练营</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <script defer src="./bank.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header class="site-header"><div class="navwrap">
+    <div class="logo"><div class="logoicon">Py</div><div><strong>Python 期末训练营</strong><small>课件驱动 · 随时练习</small></div></div>
+    <nav class="desktop-nav" aria-label="主导航">
+      <button data-nav="practice">刷题练习</button><button data-nav="mock">模拟考试</button><button data-nav="wrong">错题本</button><button data-nav="knowledge">考点清单</button>
+    </nav>
+  </div></header>
+  <main id="app" aria-live="polite"></main>
+  <nav class="mobile-nav" aria-label="手机导航">
+    <button data-nav="practice"><span class="mobile-icon">◫</span><span>刷题</span></button>
+    <button data-nav="mock"><span class="mobile-icon">◷</span><span>模拟考</span></button>
+    <button data-nav="wrong"><span class="mobile-icon">▤</span><span>错题</span></button>
+    <button data-nav="knowledge"><span class="mobile-icon">≡</span><span>考点</span></button>
+  </nav>
+  <div id="toast" class="notice" role="status"></div>
+</body>
+</html>
