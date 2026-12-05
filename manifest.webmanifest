@@ -1,0 +1,12 @@
+{
+  "name": "Python 期末训练营",
+  "short_name": "Python刷题",
+  "description": "Python课程考试练习：第2—5章及五种题型",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fb",
+  "theme_color": "#10233f",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

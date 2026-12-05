@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="42" fill="#12315b"/>
+  <rect x="31" y="31" width="130" height="130" rx="27" fill="#3478ff"/>
+  <text x="96" y="117" fill="#fff" font-family="Consolas,monospace" font-size="61" font-weight="700" text-anchor="middle">Py</text>
+</svg>
