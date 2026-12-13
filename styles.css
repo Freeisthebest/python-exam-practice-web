@@ -174,3 +174,56 @@ main{max-width:1200px;margin:27px auto 48px;padding:0 24px}.hero{background:line
 [data-theme="dark"] .option:is(.right,.wrong){box-shadow:none}
 [data-theme="dark"] .question-panel .feedback .rubric{color:var(--ink)}
 [data-theme="dark"] .mobile-nav button.active{color:var(--blue2);background:var(--cool)}
+
+/* Per-question feedback and chapter totals */
+.previous{margin:14px 0;gap:8px}
+.paper .art{width:23%;top:18px}
+.paper h2{margin-top:10px;font-size:24px}
+.paper p{margin-bottom:21px}
+.grade-title{display:flex;align-items:center;gap:9px;flex-wrap:wrap;justify-content:space-between}
+.grade-title h3{margin:0}
+.explanation,.breakdown{margin-top:18px}
+.explanation{border-top:1px solid var(--line);padding-top:17px;line-height:1.85;overflow-wrap:anywhere}
+.explanation h3,.breakdown h2{font-size:18px;margin:0 0 9px}
+.explanation p{margin:7px 0}
+.explanation p+p{color:var(--ink);background:var(--bg);border-radius:10px;padding:13px 16px}
+.explanation summary,.recheck summary,.tests summary{cursor:pointer;font-weight:600;color:var(--blue2);padding:8px 0}
+.feedback .btn{margin:8px 6px 0 0}
+.feedback .codebox{color:var(--ink);min-height:0;margin:8px 0;white-space:pre-wrap}
+.feedback .blank-row code{color:var(--ink)}
+.mismatch{margin:12px 0}
+.mismatch div{color:var(--muted);font-size:14px;margin-top:6px}
+.mismatch code{display:block;padding:6px 10px;background:var(--card);color:var(--ink);border-radius:6px;white-space:pre-wrap;overflow-wrap:anywhere}
+.tests{display:grid;gap:7px;margin-top:12px;color:var(--ink)}
+.tests details{border-top:1px solid var(--line)}
+.tests details p{font-size:14px}
+.recheck{margin-top:14px}
+.recheck small{color:var(--muted)}
+.chapter-scores{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.chapter-scores strong{font-size:14px}
+.chapter-scores span{display:block;font:650 21px/1.6 system-ui;margin-top:6px}
+.chapter-scores .bar{margin:5px 0}
+.breakdown p{margin:10px 0 0}
+@media(max-width:950px){
+ .chapter-scores{grid-template-columns:1fr 1fr;gap:12px}
+ .paper h2{font-size:21px}
+}
+@media(max-width:800px){
+ .paper .art{top:12px;width:21%;max-width:84px}
+ .paper h2{margin-top:3px}
+ .paper p{margin-bottom:10px}
+}
+@media(max-width:700px){
+ .question-actions{grid-template-columns:minmax(0,1fr)}
+ .question-actions>.btn{grid-row:2}
+ .right-actions{grid-row:1}
+ .right-actions .btn{min-width:98px}
+ .chapter-scores strong{font-size:13px}
+ .explanation{font-size:15px}
+ .paper .art{top:12px;max-width:68px}
+}
+@media(max-width:360px){
+ .paper .art{width:19%}
+ .paper p{font-size:12px}
+}
+
