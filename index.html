@@ -7,11 +7,40 @@
   <meta name="description" content="Python 期末考试训练营：章节专项、五种题型、模拟考和错题本。">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <title>Python 期末训练营</title>
-  <link rel="stylesheet" href="./styles.css?v=20261205-3">
+  <script>
+    (function () {
+      const query = window.matchMedia("(prefers-color-scheme: dark)");
+      let preference;
+      try { preference = localStorage.getItem("py-theme"); } catch {}
+      function setTheme(mode) {
+        const dark = mode === "dark";
+        document.documentElement.dataset.theme = mode;
+        document.querySelector('meta[name="theme-color"]').content = dark ? "#101722" : "#10233f";
+        const button = document.getElementById("theme");
+        if (button) {
+          button.setAttribute("aria-pressed",String(dark));
+          button.title = dark ? "切换到日间模式" : "切换到夜间模式";
+        }
+      }
+      function apply() { setTheme(preference || (query.matches ? "dark" : "light")); }
+      apply();
+      query.addEventListener?.("change", apply);
+      document.addEventListener("DOMContentLoaded", () => {
+        apply();
+        document.getElementById("theme").onclick = () => {
+          preference = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+          setTheme(preference);
+          try { localStorage.setItem("py-theme",preference); } catch {}
+        };
+      });
+    })();
+  </script>
+  <link rel="stylesheet" href="./styles.css?v=20261213-1">
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" href="./icon.svg" type="image/svg+xml">
   <script defer src="./bank.js"></script>
-  <script defer src="./app.js?v=20261205-3"></script>
+  <script defer src="./papers.js?v=20261213-1"></script>
+  <script defer src="./app.js?v=20261213-1"></script>
 </head>
 <body>
   <header class="site-header"><div class="navwrap">
@@ -19,13 +48,18 @@
     <nav class="desktop-nav" aria-label="主导航">
       <button data-nav="practice">刷题练习</button><button data-nav="mock">模拟考试</button><button data-nav="wrong">错题本</button><button data-nav="knowledge">考点清单</button>
     </nav>
+    <button id="theme" type="button" aria-label="夜间模式">
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 14.1A9 9 0 0 1 9.9 3.4 9 9 0 1 0 20.6 14.1Z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+      <span class="moon">夜间</span><span class="sun">日间</span>
+    </button>
   </div></header>
   <main id="app" aria-live="polite"></main>
   <nav class="mobile-nav" aria-label="手机导航">
-    <button data-nav="practice"><span class="mobile-icon">◫</span><span>刷题</span></button>
-    <button data-nav="mock"><span class="mobile-icon">◷</span><span>模拟考</span></button>
-    <button data-nav="wrong"><span class="mobile-icon">▤</span><span>错题</span></button>
-    <button data-nav="knowledge"><span class="mobile-icon">≡</span><span>考点</span></button>
+    <button data-nav="practice"><svg aria-hidden="true" class="mobile-icon" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span>刷题</span></button>
+    <button data-nav="mock"><svg aria-hidden="true" class="mobile-icon" viewBox="0 0 24 24"><circle cx="12" cy="13.5" r="8"/><path d="M12 10v4l3 1M10 2h4M18 7l2-2"/></svg><span>模拟考</span></button>
+    <button data-nav="wrong"><svg aria-hidden="true" class="mobile-icon" viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1Z"/><path d="m10 8 4 4m0-4-4 4"/></svg><span>错题</span></button>
+    <button data-nav="knowledge"><svg aria-hidden="true" class="mobile-icon" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5Q16 3 12 6v14"/></svg><span>考点</span></button>
   </nav>
   <div id="toast" class="notice" role="status"></div>
 </body>
