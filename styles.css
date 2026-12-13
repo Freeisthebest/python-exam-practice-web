@@ -148,7 +148,7 @@ main{max-width:1200px;margin:27px auto 48px;padding:0 24px}.hero{background:line
 [data-theme="dark"] .panel.drill-card{background:linear-gradient(108deg,#151e2b,#172740);border-color:#2a425e}
 [data-theme="dark"] :is(.exam-plan div,.paper-format .exam-plan div,.quiz-mobile-progress,.timer,.pill,.aside-info,.result-table th){background:var(--raised);border-color:var(--line);color:#b8cce7}
 [data-theme="dark"] .result-table td{border-color:var(--line)}
-[data-theme="dark"] :is(.mobile-nav button.active,.badge,.feedback,.qnum.answered,.mark,.option.selected){background:var(--cool);color:var(--blue2);border-color:#355780}
+[data-theme="dark"] :is(.mobile-nav .active,.badge,.feedback,.qnum.answered,.mark,.option.selected){background:var(--cool);color:var(--blue2);border-color:#355780}
 [data-theme="dark"] .badge.gray{background:var(--raised);color:#adbed4;border-color:#314156}
 [data-theme="dark"] :is(.qnum.correct,.badge.green,.mark.green,.feedback.correct,.option.right){background:var(--ok);border-color:#316957;color:var(--green)}
 [data-theme="dark"] :is(.qnum.incorrect,.badge.red,.mark.red,.timer.warn,.feedback.incorrect,.option.wrong){background:var(--fail);border-color:#75404a;color:var(--red)}
@@ -166,3 +166,11 @@ main{max-width:1200px;margin:27px auto 48px;padding:0 24px}.hero{background:line
 [data-theme="dark"] .qnum.current{outline-color:var(--blue)}
 [data-theme="dark"] .btn.danger{color:var(--red)}
 
+
+[data-theme="dark"] .legend-row .mark{background:#719ce6;border-color:#719ce6}
+[data-theme="dark"] .legend-row .mark.green{background:#5cbf9a;border-color:#5cbf9a}
+[data-theme="dark"] .legend-row .mark.red{background:#e78391;border-color:#e78391}
+[data-theme="dark"] .legend-row .mark.yellow{background:#d6a658;border-color:#d6a658}
+[data-theme="dark"] .option:is(.right,.wrong){box-shadow:none}
+[data-theme="dark"] .question-panel .feedback .rubric{color:var(--ink)}
+[data-theme="dark"] .mobile-nav button.active{color:var(--blue2);background:var(--cool)}
